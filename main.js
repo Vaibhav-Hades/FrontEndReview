@@ -1,8 +1,5 @@
-function handleSubmit() {
-  const name = document.getElementById("userName").value.trim();
-  if (name) {
-    alert(`Welcome to FarmConnect, ${name}! 🌾`);
-  } else {
-    alert("Please enter your name to continue.");
-  }
-}
+document.getElementById('productForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  alert("✅ Product submitted successfully!");
+  this.reset();
+});
